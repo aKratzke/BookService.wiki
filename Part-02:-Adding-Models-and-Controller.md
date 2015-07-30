@@ -9,6 +9,6 @@
 * This database will have 2 tables: Author & Book.
 
 **3. What model types did you create, and what do they store?**
-* I manually created two Models and the Entity Framework generated a third Model for me. The two Models I added were the Author.cs Model & Book.cs Model. The Model that was 
+* I manually created two Models and the Entity Framework generated a third Model for me. The two Models I added were the Author.cs Model & Book.cs Model. The Model that was automatically when the generated is the BookServiceContext.cs.
 
 
