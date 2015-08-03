@@ -3,13 +3,13 @@
 
 
 **1. Describes how you display SQL queries in the debug console.**
-* 
+* In `BookServiceContext()`, I wrote a lambda expression that 
 
 **2. What method controls if related entities are loaded?**
 * 
 
 **3. What Columns are used to create relationships between tables?**
-*  
+*  The `Books.AuthorID` and `Author.ID` columns in the `Books` and `Authors`
 
 **4. How does Entity Framework map key relationships? What are the Model object properties?**
 * 
