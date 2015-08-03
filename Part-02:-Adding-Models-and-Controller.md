@@ -3,7 +3,7 @@
 
 
 **1. What are the names of your controller methods?**
-* GetAuthors(), GetAuthor(),PutAuthor(), PostAuthor(), DeleteAuthor, Dispose & AuthorsExist
+* GetAuthors(), GetAuthor(), PutAuthor(), PostAuthor(), DeleteAuthor, Dispose & AuthorsExist
 
 **2. How many tables will your database contain?**
 * This database will have 2 tables: Author & Book.
