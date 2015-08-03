@@ -1,5 +1,5 @@
 # API Book Service
-## Part Four: [Create the JavaScript Client](http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-6)
+## Part Six: [Create the JavaScript Client](http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-6)
 
 
 **1. What does the Install-Package do?**
