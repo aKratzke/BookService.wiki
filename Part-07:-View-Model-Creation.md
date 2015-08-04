@@ -11,5 +11,5 @@
 * In this program we combine standard HTML and the Knockout.js (which just loves databases) library to go through and create a separate `<li></li>` `"foreach: books"` in our database. 
 
 **3. What URL does the JavaScript use to load the data from the server? What method is called in your server code?**
-*  
-*  
+*  In `app.js`, on line 6, where `var booksUri = '/api/books/';`
+*  The method called in the `app.js` client code to use the data from the server, is the `GET` method on line 22.
